@@ -2,6 +2,8 @@
 
 A browser-based Library Management System built with vanilla HTML, CSS, and JavaScript. Features full CRUD for books, borrow/return workflows, a waiting queue, overdue fine tracking, and real-time Google Books search integration — all persisted via `localStorage` with no backend required.
 
+🌐 **Live Demo:** [https://kyross101.github.io/library_system/](https://kyross101.github.io/library_system/)
+
 ---
 
 ## 🗂️ Project Structure
@@ -55,8 +57,8 @@ library-management-system/
 
 ```bash
 # Clone the repository
-git clone https://github.com/Kyross101/library-management-system.git
-cd library-management-system
+git clone https://github.com/Kyross101/library_system.git
+cd library_system
 
 # Open in browser
 # Simply double-click index.html
